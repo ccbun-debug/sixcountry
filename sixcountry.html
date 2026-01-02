@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>戰國大冒險：消失的六個國家</title>
+    <style>
+        /* --- 裝潢 (CSS) --- */
+        body {
+            background-color: #fdf5e6; /* 仿宣紙色 */
+            font-family: "Microsoft JhengHei", "微軟正黑體", sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        /* 頂部標題區 */
+        .header-section {
+            background-color: #8b0000; /* 深紅色 */
+            color: #ffd700; /* 金色文字 */
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 8px double #ffd700;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        .header-section h1 {
+            font-size: 3.5em;
+            margin: 0;
+            text-shadow: 3px 3px 6px #000;
+        }
+
+        .header-section p {
+            font-size: 1.5em;
+            margin-top: 15px;
+            letter-spacing: 4px;
+        }
+
+        /* 內容容器 */
+        .container {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* 課文區 */
+        .content-card {
+            background-color: #fffaf0;
+            padding: 40px;
+            border: 2px solid #8b0000;
+            box-shadow: 10px 10px 0px #deb887;
+            line-height: 2;
+            font-size: 1.15em;
+        }
+
+        .ancient-quote {
+            background-color: #fff5ee;
+            border-left: 8px solid #8b0000;
+            padding: 20px;
+            margin: 30px 0;
+            font-size: 1.4em;
+            font-weight: bold;
+            color: #8b0000;
+            text-align: center;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+        }
+
+        .highlight {
+            color: #d2691e;
+            font-weight: bold;
+            border-bottom: 2px dashed #d2691e;
+        }
+
+        .lesson-points {
+            list-style-type: "🏮 ";
+            padding-left: 30px;
+            background: #fdf5e6;
+            padding: 20px 40px;
+            border-radius: 10px;
+        }
+
+        /* 測驗區 */
+        .quiz-section {
+            margin-top: 50px;
+            padding: 30px;
+            background-color: #f5f5dc;
+            border: 3px dashed #8b0000;
+            border-radius: 20px;
+        }
+
+        .quiz-title {
+            text-align: center;
+            color: #8b0000;
+            font-size: 2em;
+        }
+
+        .question {
+            margin-bottom: 30px;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .options button {
+            background-color: #deb887;
+            border: 2px solid #8b0000;
+            padding: 12px 25px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+            border-radius: 30px;
+            transition: all 0.3s;
+        }
+
+        .options button:hover {
+            background-color: #8b0000;
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        /* 回饋視窗 */
+        #feedback-box {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 40px;
+            border: 5px solid #ffd700;
+            border-radius: 20px;
+            box-shadow: 0 0 50px rgba(0,0,0,0.5);
+            text-align: center;
+            z-index: 1000;
+            width: 80%;
+            max-width: 400px;
+        }
+
+        .close-btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #8b0000;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-section">
+        <h1>戰國大冒險 🕵️‍♂️</h1>
+        <p>—— 消失的六個國家 ——</p>
+    </div>
+
+    <div class="container">
+        <div class="content-card">
+            <h2>💡 蘇大偵探的秘密報告</h2>
+            <p>在兩千多年前的戰國時代，有六個強大的國家（齊、楚、燕、韓、趙、魏），最後竟然都被秦國消滅了！這到底是為什麼呢？很多人以為是因為秦國的士兵特別強，但蘇洵（蘇大偵探）卻看出了背後的真相：</p>
+            
+            <div class="ancient-quote">
+                「六國破滅，非兵不利，戰不善，弊在賂秦。」
+            </div>
+
+            <p>這句話的意思是：六國的滅亡，並不是因為武器不好或打仗不行，真正的錯誤在於 <span class="highlight">「送土地給秦國換取和平」</span>。</p>
+
+            <p>蘇偵探用了一個很棒的比喻：這就像是面對一隻<strong>飢餓的老虎 🐯</strong>，你因為害怕被吃掉，就割下自己身上的肉餵牠：</p>
+            
+            <ul class="lesson-points">
+                <li><strong>自己變弱：</strong> 你的肉（國土）變少了，體力就變弱。</li>
+                <li><strong>敵人變強：</strong> 老虎（秦國）吃了肉，變得更有力氣。</li>
+                <li><strong>最後結局：</strong> 老虎吃飽了，最後還是會回過頭來把你吃光！</li>
+            </ul>
+        </div>
+
+        <div class="quiz-section">
+            <h2 class="quiz-title">📜 謀略家大考驗</h2>
+            
+            <div class="question">
+                <p><strong>Q1. 蘇大偵探認為，六國滅亡的「弊端」是什麼？</strong></p>
+                <div class="options">
+                    <button onclick="checkAnswer(1, 'A')">A. 武器太差</button>
+                    <button onclick="checkAnswer(1, 'B')">B. 賄賂(送禮)給秦國</button>
+                    <button onclick="checkAnswer(1, 'C')">C. 運氣不好</button>
+                </div>
+            </div>
+
+            <div class="question">
+                <p><strong>Q2. 在「割肉餵虎」的比喻中，誰是那隻貪心的老虎？</strong></p>
+                <div class="options">
+                    <button onclick="checkAnswer(2, 'A')">A. 秦國</button>
+                    <button onclick="checkAnswer(2, 'B')">B. 楚國</button>
+                    <button onclick="checkAnswer(2, 'C')">C. 齊國</button>
+                </div>
+            </div>
+
+            <div class="question">
+                <p><strong>Q3. 蘇洵認為，如果不送土地，結局可能會有什麼變化？</strong></p>
+                <div class="options">
+                    <button onclick="checkAnswer(3, 'A')">A. 還是會馬上滅亡</button>
+                    <button onclick="checkAnswer(3, 'B')">B. 可能不會那麼快滅亡</button>
+                    <button onclick="checkAnswer(3, 'C')">C. 秦國會被嚇跑</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="feedback-box">
+        <h2 id="feedback-title"></h2>
+        <p id="feedback-text"></p>
+        <button class="close-btn" onclick="closeFeedback()">繼續挑戰！</button>
+    </div>
+
+    <script>
+        function checkAnswer(num, choice) {
+            const box = document.getElementById('feedback-box');
+            const title = document.getElementById('feedback-title');
+            const text = document.getElementById('feedback-text');
+            
+            box.style.display = "block";
+
+            if (num === 1) {
+                if (choice === 'B') {
+                    title.innerText = "🌟 答對了！";
+                    text.innerText = "蘇偵探說「弊在賂秦」，你已經看穿真相了！";
+                } else {
+                    title.innerText = "❌ 再想想...";
+                    text.innerText = "蘇偵探強調這不是武器的問題喔！";
+                }
+            } else if (num === 2) {
+                if (choice === 'A') {
+                    title.innerText = "🐯 賓果！";
+                    text.innerText = "秦國就是那隻越餵越強大的老虎！";
+                } else {
+                    title.innerText = "❌ 弄錯老虎了";
+                    text.innerText = "誰是那個一直拿別人土地的國家呢？";
+                }
+            } else if (num === 3) {
+                if (choice === 'B') {
+                    title.innerText = "👑 戰國大謀略家！";
+                    text.innerText = "完全正確！雖然不保證贏，但至少不會自己削弱自己！恭喜你完成挑戰！";
+                } else {
+                    title.innerText = "❌ 再推論看看";
+                    text.innerText = "不送土地雖然辛苦，但比起送死好多了。";
+                }
+            }
+        }
+
+        function closeFeedback() {
+            document.getElementById('feedback-box').style.display = "none";
+        }
+    </script>
+</body>
+</html>
